@@ -17,8 +17,8 @@ cp -r session-resume ~/.codex/skills/
 
 **Windows (PowerShell):**
 ```powershell
-New-Item -ItemType Directory -Force -Path "\$env:USERPROFILE\.codex\skills"
-Copy-Item -Recurse -Force "session-resume" "\$env:USERPROFILE\.codex\skills\"
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.codex\skills"
+Copy-Item -Recurse -Force "session-resume" "$env:USERPROFILE\.codex\skills\"
 ```
 
 *(Optional)* Add a trigger rule to your global `~/.codex/AGENTS.md`:
